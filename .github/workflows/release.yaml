@@ -15,7 +15,7 @@ jobs:
     uses: stuttgart-things/github-workflow-templates/.github/workflows/call-go-release.yaml@1ff2f0c7cb27d361f61cdaf4e2b9eec78140d8b0 # v1.4.4
     with:
       runs-on: ubuntu-latest
-      go-version: "1.26.6"
+      go-version: "1.26.12"
       stage-image: true
       # Moves :latest onto every release. Without it the pipeline only ever
       # writes the version tag, and :latest sat on v0.2.0 from March while
