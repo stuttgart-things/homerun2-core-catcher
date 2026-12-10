@@ -1,3 +1,10 @@
+## [1.3.1](https://github.com/stuttgart-things/homerun2-core-catcher/compare/v1.3.0...v1.3.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** bump Go to 1.26.12 for stdlib CVEs ([#146](https://github.com/stuttgart-things/homerun2-core-catcher/issues/146)) ([46b9c96](https://github.com/stuttgart-things/homerun2-core-catcher/commit/46b9c965f624b7aac1f6ab303801e82ed34f2b78))
+
 # [1.3.0](https://github.com/stuttgart-things/homerun2-core-catcher/compare/v1.2.0...v1.3.0) (2026-10-20)
 
 
