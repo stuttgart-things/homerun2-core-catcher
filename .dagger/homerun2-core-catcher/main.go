@@ -7,14 +7,14 @@ package main
 
 import (
 	"context"
-	"dagger/dagger/internal/dagger"
+	"dagger/homerun2-core-catcher/internal/dagger"
 	"fmt"
 )
 
-type Dagger struct{}
+type Homerun2CoreCatcher struct{}
 
 // Lint runs golangci-lint on the source code
-func (m *Dagger) Lint(
+func (m *Homerun2CoreCatcher) Lint(
 	ctx context.Context,
 	src *dagger.Directory,
 	// +optional
@@ -31,7 +31,7 @@ func (m *Dagger) Lint(
 //
 // It returns the test output and fails the call when the suite fails - the
 // point being that CI can go red. See issue #107.
-func (m *Dagger) Test(
+func (m *Homerun2CoreCatcher) Test(
 	ctx context.Context,
 	src *dagger.Directory,
 	// +optional
@@ -62,7 +62,7 @@ func (m *Dagger) Test(
 }
 
 // Build compiles the Go binary
-func (m *Dagger) Build(
+func (m *Homerun2CoreCatcher) Build(
 	ctx context.Context,
 	src *dagger.Directory,
 	// +optional
@@ -92,7 +92,7 @@ func (m *Dagger) Build(
 }
 
 // BuildImage builds a container image using ko and optionally pushes it
-func (m *Dagger) BuildImage(
+func (m *Homerun2CoreCatcher) BuildImage(
 	ctx context.Context,
 	src *dagger.Directory,
 	// +optional
@@ -109,7 +109,7 @@ func (m *Dagger) BuildImage(
 }
 
 // ScanImage scans a container image for vulnerabilities using Trivy
-func (m *Dagger) ScanImage(
+func (m *Homerun2CoreCatcher) ScanImage(
 	ctx context.Context,
 	imageRef string,
 	// +optional
@@ -122,7 +122,7 @@ func (m *Dagger) ScanImage(
 }
 
 // BuildAndTestBinary builds the binary and runs integration tests with Redis
-func (m *Dagger) BuildAndTestBinary(
+func (m *Homerun2CoreCatcher) BuildAndTestBinary(
 	ctx context.Context,
 	source *dagger.Directory,
 	// +optional
@@ -240,7 +240,7 @@ exit 1
 // IntegrationTest runs a full end-to-end test: spins up Redis, downloads the
 // omni-pitcher binary from GitHub releases, pitches test messages through it,
 // and verifies the core-catcher consumes them all.
-func (m *Dagger) IntegrationTest(
+func (m *Homerun2CoreCatcher) IntegrationTest(
 	ctx context.Context,
 	// Core-catcher source directory
 	source *dagger.Directory,
