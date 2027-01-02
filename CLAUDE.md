@@ -11,7 +11,7 @@ homerun2-core-catcher — Go microservice that consumes messages from Redis Stre
 - **Library**: `homerun-library` for shared types, Redis JSON, helpers
 - **TUI**: Bubble Tea + Lip Gloss (CLI mode)
 - **Build**: ko (`.ko.yaml`), no Dockerfile
-- **CI**: Dagger modules (`dagger/main.go`), Taskfile
+- **CI**: Dagger modules (`.dagger/homerun2-core-catcher/main.go`), Taskfile
 - **Deploy**: KCL manifests (`kcl/`), Kustomize, Kubernetes
 - **Infra**: GitHub Actions, semantic-release, renovate
 
@@ -89,7 +89,7 @@ Redis Stream ──► RedisCatcher ──┬──► LogHandler (structured sl
 - `internal/tui/` — Bubble Tea TUI (app, table, search, detail)
 - `internal/config/` — env-based config loading
 - `internal/banner/` — animated TUI startup banner
-- `dagger/main.go` — CI functions (Lint, Build, BuildImage, ScanImage, BuildAndTestBinary, IntegrationTest)
+- `.dagger/homerun2-core-catcher/main.go` — CI functions (Lint, Build, BuildImage, ScanImage, BuildAndTestBinary, IntegrationTest)
 - `kcl/` — KCL deployment manifests
 - `tests/kcl-deploy-profile.yaml` — generic KCL deploy profile
 - `tests/kcl-movie-scripts-profile.yaml` — movie-scripts cluster profile
